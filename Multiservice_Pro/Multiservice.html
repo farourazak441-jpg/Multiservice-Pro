@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiservice Pro - Transformez vos idées en réalité</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f8f9fa;
+color:#333;
+}
+
+/* Animation */
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Header */
+
+header{
+background:#0D6EFD;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* Navigation */
+
+nav{
+background:#FFC107;
+display:flex;
+justify-content:center;
+padding:10px;
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Sections */
+
+section{
+padding:40px 20px;
+}
+
+h1,h2,h3{
+color:#0D6EFD;
+}
+
+/* Services */
+
+.service{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.service div{
+flex:1 1 200px;
+background:white;
+border-radius:10px;
+padding:20px;
+text-align:center;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.service div:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Bouton */
+
+.btn-whatsapp{
+display:inline-block;
+margin-top:10px;
+background:#25D366;
+color:white;
+padding:10px 15px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Tableau */
+
+table{
+width:100%;
+border-collapse: collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ddd;
+}
+
+th, td{
+padding:12px;
+text-align:center;
+}
+
+/* Galerie */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.gallery img{
+width:250px;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+transition:0.4s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Formulaire */
+
+form input, form textarea{
+width:100%;
+padding:10px;
+margin:5px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+form button{
+background:#25D366;
+color:white;
+padding:10px 15px;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* Témoignages */
+
+.temoignages{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.temoignage{
+background:white;
+padding:20px;
+border-radius:10px;
+flex:1 1 250px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+
+footer{
+background:#0D6EFD;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WhatsApp flottant */
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:25px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Multiservice Pro</h1>
+<p>Transformez vos idées en réalité</p>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#tarifs">Tarifs</a>
+<a href="#galerie">Galerie</a>
+<a href="#temoignages">Avis clients</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="services" class="fade">
+
+<h2>Nos Services Créatifs</h2>
+
+<div class="service">
+
+<div>
+<h3>🎵 Chansons personnalisées</h3>
+<p>Anniversaires, mariages, déclarations d’amour et hommages.</p>
+<a class="btn-whatsapp" href="https://wa.me/2290146088930">Commander</a>
+</div>
+
+<div>
+<h3>📸 Montage photo / vidéo</h3>
+<p>Transformez vos souvenirs en vidéos incroyables.</p>
+<a class="btn-whatsapp" href="https://wa.me/2290146088930">Commander</a>
+</div>
+
+<div>
+<h3>🎨 Affiches publicitaires</h3>
+<p>Affiches modernes pour événements et entreprises.</p>
+<a class="btn-whatsapp" href="https://wa.me/2290146088930">Commander</a>
+</div>
+
+<div>
+<h3>🧠 Création de logo</h3>
+<p>Logo professionnel pour entreprise ou marque.</p>
+<a class="btn-whatsapp" href="https://wa.me/2290146088930">Commander</a>
+</div>
+
+<div>
+<h3>💻 Création de site web</h3>
+<p>Sites web modernes adaptés aux téléphones et ordinateurs.</p>
+<a class="btn-whatsapp" href="https://wa.me/2290146088930">Commander</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="tarifs" class="fade">
+
+<h2>Nos Tarifs</h2>
+
+<table>
+
+<tr>
+<th>Service</th>
+<th>Prix FCFA</th>
+<th>Commander</th>
+</tr>
+
+<tr>
+<td>Chansons personnalisées</td>
+<td>2 500 – 5 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Montage photo / vidéo</td>
+<td>2 000 – 6 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Affiches publicitaires</td>
+<td>1 500 – 5 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Logo professionnel</td>
+<td>3 000 – 8 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Site web simple</td>
+<td>15 000 – 25 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Site web professionnel</td>
+<td>35 000 – 50 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+<tr>
+<td>Site web complet</td>
+<td>60 000 – 100 000</td>
+<td><a class="btn-whatsapp" href="https://wa.me/2290146088930">WhatsApp</a></td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="galerie" class="fade">
+
+<h2>Galerie</h2>
+
+<div class="gallery">
+<img src="images/1.jpg">
+<img src="images/2.jpg">
+<img src="images/3.png">
+<img src="images/4.png">
+<img src="images/5.png">
+</div>
+
+</section>
+
+<section id="temoignages" class="fade">
+
+<h2>Avis de nos clients</h2>
+
+<div class="temoignages">
+
+<div class="temoignage">
+⭐ "Super montage vidéo, merci Multiservice Pro !"
+</div>
+
+<div class="temoignage">
+⭐ "Le logo est magnifique, travail très professionnel."
+</div>
+
+<div class="temoignage">
+⭐ "Service rapide et très créatif. Je recommande."
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="fade">
+
+<h2>Contactez-nous</h2>
+
+<form>
+<input type="text" placeholder="Votre nom" required>
+<input type="text" placeholder="Service désiré" required>
+<textarea placeholder="Votre message" rows="5"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+
+<p>📱 WhatsApp : <a href="https://wa.me/2290146088930">+229 01 46 08 89 30</a></p>
+
+<p>Facebook :
+<a href="https://www.facebook.com/profile.php?id=61584998026387">
+Multiservice Pro
+</a>
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 Multiservice Pro - Tous droits réservés</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/2290146088930">💬</a>
+
+<script>
+
+const elements = document.querySelectorAll('.fade');
+
+function showOnScroll(){
+
+elements.forEach(el => {
+
+const position = el.getBoundingClientRect().top;
+const screen = window.innerHeight;
+
+if(position < screen - 100){
+el.classList.add('visible');
+}
+
+});
+
+}
+
+window.addEventListener("scroll", showOnScroll);
+
+</script>
+
+</body>
+</html>
